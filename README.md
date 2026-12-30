@@ -33,8 +33,8 @@ Your CSV is processed in your browser and is not uploaded by this page.
 The date of your last export is saved in your browser's local storage, so the next export can skip older sessions. It records the download, not a successful import.
 The page loads its font from Google Fonts. Without a connection, it uses your device's font.
 Never commit your own Forest export to this repository. It contains your personal study history.
-**
-Known limitations**
+
+**Known limitations**
 
 On iPhone, opening an .ics file from Files may only show a preview. Importing from Calendar on a Mac is usually easier.
 Apps with their own CSV rules may round times or drop fields that have no matching column.
